@@ -1,5 +1,5 @@
 {
-  "name": "open-websearch",
+  "name": "@iflow-mcp/open-websearch",
   "version": "1.2.0",
   "description": "web search the internet",
   "type": "module",
